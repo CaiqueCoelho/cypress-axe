@@ -1,10 +1,13 @@
 {
-  "name": "cypress-axe-v14",
-  "version": "1.2.0",
+  "name": "@caiquecoelho/cypress-axe",
+  "version": "1.8.0",
   "license": "MIT",
   "description": "Test accessibility with axe-core in Cypress",
   "homepage": "https://github.com/CaiqueCoelho/cypress-axe",
-  "repository": "https://github.com/CaiqueCoelho/cypress-axe",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CaiqueCoelho/cypress-axe.git"
+  },
   "files": [
     "dist"
   ],
@@ -29,11 +32,7 @@
   },
   "peerDependencies": {
     "axe-core": "^3 || ^4",
-<<<<<<< HEAD
-    "cypress": "^10 || ^11 || ^12 || ^13 || ^14"
-=======
     "cypress": "^10 || ^11 || ^12 || ^13 || ^14 || ^15 || ^16"
->>>>>>> upstream/master
   },
   "devDependencies": {
     "@types/node": "^22.13.14",
