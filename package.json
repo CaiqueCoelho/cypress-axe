@@ -1,6 +1,6 @@
 {
   "name": "@caiquecoelho/cypress-axe",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "license": "MIT",
   "description": "Test accessibility with axe-core in Cypress",
   "homepage": "https://github.com/CaiqueCoelho/cypress-axe",
@@ -32,7 +32,7 @@
   },
   "peerDependencies": {
     "axe-core": "^3 || ^4",
-    "cypress": "^10 || ^11 || ^12 || ^13 || ^14 || ^15 || ^16"
+    "cypress": ">=10"
   },
   "devDependencies": {
     "@types/node": "^22.13.14",

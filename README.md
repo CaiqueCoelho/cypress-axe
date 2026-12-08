@@ -4,13 +4,22 @@
 
 Test accessibility with [axe-core](https://github.com/dequelabs/axe-core) in [Cypress](https://cypress.io).
 
-This is a fork of [component-driven/cypress-axe](https://github.com/component-driven/cypress-axe) published with Cypress 16 support. Upstream merged that support but has not released it: the latest `cypress-axe` on npm is 1.7.0, which only accepts Cypress up to 15. The code is the same as upstream `master`, so you can go back to `cypress-axe` once a new version is released there.
+**Works with Cypress 16.** This is a fork of [component-driven/cypress-axe](https://github.com/component-driven/cypress-axe). Upstream merged Cypress 16 support but has not released it: the latest `cypress-axe` on npm is 1.7.0, which only accepts Cypress up to 15. The code is the same as upstream `master`, so you can go back to `cypress-axe` once a new version is released there.
+
+## Cypress versions
+
+| Cypress | Status |
+| --- | --- |
+| 10 to 16 | Supported |
+| 17 and newer | Installs with no peer dependency warning, not yet tested |
+
+The `cypress` peer dependency is `>=10`, with no upper limit, so a new Cypress major does not need a new release of this package to install. A new major can still break something, so if you hit a problem on a version newer than 16, please open an issue.
 
 ## Installation
 
 1. **Install `@caiquecoelho/cypress-axe` and peer dependencies from npm:**
 
-- For Cypress v10 to v16, install the latest axe-core, cypress, and @caiquecoelho/cypress-axe
+- For Cypress v10 and above (including v16), install the latest axe-core, cypress, and @caiquecoelho/cypress-axe
 
 ```sh
 npm install --save-dev axe-core cypress @caiquecoelho/cypress-axe
