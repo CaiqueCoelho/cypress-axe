@@ -1,20 +1,28 @@
-# cypress-axe
+# @caiquecoelho/cypress-axe
 
-[![npm](https://img.shields.io/npm/v/cypress-axe.svg)](https://www.npmjs.com/package/cypress-axe) [![Node.js CI status](https://github.com/component-driven/cypress-axe/workflows/Node.js%20CI/badge.svg)](https://github.com/component-driven/cypress-axe/actions)
+[![npm](https://img.shields.io/npm/v/@caiquecoelho/cypress-axe.svg)](https://www.npmjs.com/package/@caiquecoelho/cypress-axe)
 
 Test accessibility with [axe-core](https://github.com/dequelabs/axe-core) in [Cypress](https://cypress.io).
 
+This is a fork of [component-driven/cypress-axe](https://github.com/component-driven/cypress-axe) published with Cypress 16 support. Upstream merged that support but has not released it: the latest `cypress-axe` on npm is 1.7.0, which only accepts Cypress up to 15. The code is the same as upstream `master`, so you can go back to `cypress-axe` once a new version is released there.
+
 ## Installation
 
-1. **Install `cypress-axe` and peer dependencies from npm:**
+1. **Install `@caiquecoelho/cypress-axe` and peer dependencies from npm:**
 
-- For Cypress v10 and above, install the latest axe-core, cypress, and cypress-axe
+- For Cypress v10 to v16, install the latest axe-core, cypress, and @caiquecoelho/cypress-axe
 
 ```sh
-npm install --save-dev axe-core cypress cypress-axe
+npm install --save-dev axe-core cypress @caiquecoelho/cypress-axe
 ```
 
-- For Cypress v9, install cypress-axe 0.x.x and your specific cypress version. For example, if you are using cypress v9.6.0
+- If you are moving from `cypress-axe` and want to keep your imports and types as they are, install it under the old name with an alias instead
+
+```sh
+npm install --save-dev cypress-axe@npm:@caiquecoelho/cypress-axe
+```
+
+- For Cypress v9, install the upstream cypress-axe 0.x.x and your specific cypress version. For example, if you are using cypress v9.6.0
 
 ```sh
 npm install --save-dev axe-core cypress@9.6.0 cypress-axe@0.14.0
@@ -26,14 +34,16 @@ npm install --save-dev axe-core cypress@9.6.0 cypress-axe@0.14.0
 - For Cypress v9 and below update `cypress/support/index.js` file to include the cypress-axe commands by adding:
 
 ```js
-import 'cypress-axe'
+import '@caiquecoelho/cypress-axe'
 ```
+
+With the alias install, keep `import 'cypress-axe'`.
 
 3. **Add a task to log the messages to the terminal** when Cypress executes the spec files. [Example - configuring log task](https://docs.cypress.io/api/commands/task.html#Usage).
 
 ### TypeScript
 
-If you’re using TypeScript, add cypress-axe types to your Cypress’ `tsconfig.json` file:
+If you’re using TypeScript, add the package types to your Cypress’ `tsconfig.json` file (use `cypress-axe` instead if you installed with the alias):
 
 ```json
 {
@@ -41,7 +51,7 @@ If you’re using TypeScript, add cypress-axe types to your Cypress’ `tsconfig
     "baseUrl": "./",
     "target": "es5",
     "lib": ["esnext", "dom"],
-    "types": ["cypress", "cypress-axe"]
+    "types": ["cypress", "@caiquecoelho/cypress-axe"]
   },
   "include": ["."]
 }
